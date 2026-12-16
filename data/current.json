@@ -1,16 +1,52 @@
 {
-  "update_time": "2026-12-16 05:50:57",
+  "update_time": "2026-12-16 16:58:46",
   "source": "同花顺热榜",
   "total": 100,
   "data": [
     {
       "rank": 1,
+      "code": "002467",
+      "name": "二六三",
+      "price": 6.77,
+      "turnover": 36.12,
+      "change_pct": 10.08,
+      "hot_value": "512692.0",
+      "rank_chg": 0,
+      "popularity_tag": "7天5板",
+      "concept_tags": [
+        "云办公",
+        "Web3.0"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 2,
+      "code": "000158",
+      "name": "常山北明",
+      "price": 20.39,
+      "turnover": 19.95,
+      "change_pct": -10.02,
+      "hot_value": "365156.0",
+      "rank_chg": 0,
+      "popularity_tag": "持续上榜",
+      "concept_tags": [
+        "华为昇腾",
+        "华为盘古"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 3,
       "code": "002086",
       "name": "东方海洋",
-      "price": 6.96,
-      "turnover": 34.56,
-      "change_pct": 4.19,
-      "hot_value": "1292999.0",
+      "price": 6.98,
+      "turnover": 43.21,
+      "change_pct": 4.49,
+      "hot_value": "313320.0",
       "rank_chg": 0,
       "popularity_tag": "持续上榜",
       "concept_tags": [
@@ -22,31 +58,13 @@
       "browse_rank": 0
     },
     {
-      "rank": 2,
-      "code": "000158",
-      "name": "常山北明",
-      "price": 20.39,
-      "turnover": 16.73,
-      "change_pct": -10.02,
-      "hot_value": "1206898.0",
-      "rank_chg": 0,
-      "popularity_tag": "持续上榜",
-      "concept_tags": [
-        "华为昇腾",
-        "华为盘古"
-      ],
-      "analyse": "1、据同花顺iFinD数据，截至12月16日，常山北明此前20个交易日累计上涨100.53%，短期涨幅较大后回落。\n2、据2026年12月5日公告，截至2026年12月4日公司股票收盘价24.19元/股，滚动市盈率1049.43倍，显著高于所属软件和信息技术服务业57.60倍的平均水平，公司提示股价可能存在短期涨幅较大后快速下跌的风险。\n3、据同花顺iFinD数据，截至12月16日9时27分，公司主力资金今日净流出3153.72万元。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 2,
-      "browse_rank": 0
-    },
-    {
-      "rank": 3,
+      "rank": 4,
       "code": "002242",
       "name": "九阳股份",
-      "price": 32.59,
-      "turnover": 11.38,
-      "change_pct": -5.75,
-      "hot_value": "807634.0",
+      "price": 32.0,
+      "turnover": 15.6,
+      "change_pct": -7.46,
+      "hot_value": "230522.0",
       "rank_chg": 0,
       "popularity_tag": "持续上榜",
       "concept_tags": [
@@ -58,13 +76,85 @@
       "browse_rank": 0
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "code": "600877",
+      "name": "电科芯片",
+      "price": 12.45,
+      "turnover": 5.83,
+      "change_pct": 9.98,
+      "hot_value": "226639.0",
+      "rank_chg": 0,
+      "popularity_tag": "2天2板",
+      "concept_tags": [
+        "MCU芯片",
+        "卫星导航"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 6,
+      "code": "600376",
+      "name": "首开股份",
+      "price": 3.17,
+      "turnover": 1.89,
+      "change_pct": 10.07,
+      "hot_value": "218890.0",
+      "rank_chg": 0,
+      "popularity_tag": "3天3板",
+      "concept_tags": [
+        "物业管理",
+        "租售同权"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 7,
+      "code": "000656",
+      "name": "金科股份",
+      "price": 0.63,
+      "turnover": 0.71,
+      "change_pct": -10.0,
+      "hot_value": "216489.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "托育服务",
+        "物业管理"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 8,
+      "code": "600797",
+      "name": "浙大网新",
+      "price": 9.26,
+      "turnover": 35.74,
+      "change_pct": 1.31,
+      "hot_value": "208915.0",
+      "rank_chg": 0,
+      "popularity_tag": "5天3板",
+      "concept_tags": [
+        "华为鲲鹏",
+        "华为昇腾"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 9,
       "code": "600410",
       "name": "华胜天成",
-      "price": 21.97,
-      "turnover": 21.79,
-      "change_pct": -0.14,
-      "hot_value": "726655.0",
+      "price": 22.12,
+      "turnover": 27.57,
+      "change_pct": 0.55,
+      "hot_value": "191279.0",
       "rank_chg": 0,
       "popularity_tag": "持续上榜",
       "concept_tags": [
@@ -76,108 +166,18 @@
       "browse_rank": 0
     },
     {
-      "rank": 5,
+      "rank": 10,
       "code": "603667",
       "name": "五洲新春",
-      "price": 64.78,
-      "turnover": 17.44,
-      "change_pct": 5.05,
-      "hot_value": "579989.0",
+      "price": 64.6,
+      "turnover": 19.93,
+      "change_pct": 4.9,
+      "hot_value": "173622.0",
       "rank_chg": 0,
       "popularity_tag": "",
       "concept_tags": [
         "减速器",
         "人形机器人"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 6,
-      "code": "002031",
-      "name": "巨轮智能",
-      "price": 5.3,
-      "turnover": 15.41,
-      "change_pct": 3.92,
-      "hot_value": "515719.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天1板",
-      "concept_tags": [
-        "减速器",
-        "人形机器人"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 7,
-      "code": "000721",
-      "name": "西安饮食",
-      "price": 8.97,
-      "turnover": 9.07,
-      "change_pct": -10.03,
-      "hot_value": "484709.0",
-      "rank_chg": 0,
-      "popularity_tag": "8天6板",
-      "concept_tags": [
-        "预制菜",
-        "职业教育"
-      ],
-      "analyse": "1、据同花顺iFinD数据，西安饮食此前5个交易日累计上涨45.34%，此前20个交易日累计上涨72.79%，股价处于阶段高位后回落。\n2、据同花顺iFinD数据，截至12月16日9时30分，餐饮板块涨跌幅为-2.32%，旅游及酒店板块涨跌幅为-1.85%，西安饮食下跌7.92%，全聚德、桂林旅游等跟跌。\n3、据2026年12月12日公告，公司对位于西安市碑林区东大街298号1幢10101室房屋建筑物及土地资产组计提资产减值准备3256.09万元，相应减少公司2026年度合并报表利润总额3256.09万元。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 8,
-      "code": "000530",
-      "name": "冰山冷热",
-      "price": 11.13,
-      "turnover": 11.01,
-      "change_pct": -10.02,
-      "hot_value": "455561.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "无人零售",
-        "冰雪产业"
-      ],
-      "analyse": "1、据2026年12月14日股票交易异常波动公告，公司澄清2026年截至目前冰雪场馆业务尚未确认收入、液冷相关产品2026年收入低于100万元且营收占比极低，部分产品可投入商用时间尚不确定，概念炒作与经营实际明显背离。\n2、据同花顺iFinD数据，截至12月16日9时26分，冰山冷热此前5个交易日累计上涨6.55%，今年以来累计上涨53.09%，此前涨幅较大后回落。\n3、据同花顺iFinD数据，截至12月16日9时26分，空气能热泵板块涨跌幅为-1.19%、无人零售板块涨跌幅为-1.04%，冰山冷热下跌10.02%，板块内多只个股触及跌停或跟跌。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 9,
-      "code": "600797",
-      "name": "浙大网新",
-      "price": 8.91,
-      "turnover": 30.91,
-      "change_pct": -2.52,
-      "hot_value": "453472.0",
-      "rank_chg": 0,
-      "popularity_tag": "5天3板",
-      "concept_tags": [
-        "华为鲲鹏",
-        "华为昇腾"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 10,
-      "code": "600719",
-      "name": "大连热电",
-      "price": 7.67,
-      "turnover": 27.2,
-      "change_pct": 2.81,
-      "hot_value": "450976.0",
-      "rank_chg": 0,
-      "popularity_tag": "4天3板",
-      "concept_tags": [
-        "国企改革",
-        "大连自贸区"
       ],
       "analyse": "",
       "xueqiu_rank": 0,
@@ -185,17 +185,17 @@
     },
     {
       "rank": 11,
-      "code": "002467",
-      "name": "二六三",
-      "price": 6.29,
-      "turnover": 27.51,
-      "change_pct": 2.28,
-      "hot_value": "439042.0",
+      "code": "600103",
+      "name": "青山纸业",
+      "price": 3.5,
+      "turnover": 16.39,
+      "change_pct": 10.06,
+      "hot_value": "151020.0",
       "rank_chg": 0,
-      "popularity_tag": "7天4板",
+      "popularity_tag": "首板涨停",
       "concept_tags": [
-        "云办公",
-        "Web3.0"
+        "乡村振兴",
+        "共封装光学(CPO)"
       ],
       "analyse": "",
       "xueqiu_rank": 0,
@@ -203,17 +203,17 @@
     },
     {
       "rank": 12,
-      "code": "600171",
-      "name": "上海贝岭",
-      "price": 25.94,
-      "turnover": 13.47,
-      "change_pct": 1.57,
-      "hot_value": "411213.0",
+      "code": "000818",
+      "name": "航锦科技",
+      "price": 11.33,
+      "turnover": 8.29,
+      "change_pct": 10.0,
+      "hot_value": "142057.0",
       "rank_chg": 0,
-      "popularity_tag": "2天1板",
+      "popularity_tag": "4天3板",
       "concept_tags": [
-        "MCU芯片",
-        "汽车芯片"
+        "算力租赁",
+        "东数西算(算力)"
       ],
       "analyse": "",
       "xueqiu_rank": 0,
@@ -221,17 +221,17 @@
     },
     {
       "rank": 13,
-      "code": "002261",
-      "name": "拓维信息",
-      "price": 26.68,
-      "turnover": 13.56,
-      "change_pct": 2.58,
-      "hot_value": "389835.0",
+      "code": "003021",
+      "name": "兆威机电",
+      "price": 109.87,
+      "turnover": 8.97,
+      "change_pct": 10.0,
+      "hot_value": "134423.0",
       "rank_chg": 0,
-      "popularity_tag": "",
+      "popularity_tag": "2天2板",
       "concept_tags": [
-        "华为盘古",
-        "华为昇腾"
+        "减速器",
+        "人形机器人"
       ],
       "analyse": "",
       "xueqiu_rank": 0,
@@ -239,263 +239,30 @@
     },
     {
       "rank": 14,
-      "code": "000888",
-      "name": "峨眉山A",
-      "price": 14.33,
-      "turnover": 15.39,
-      "change_pct": -9.99,
-      "hot_value": "368762.0",
-      "rank_chg": 0,
-      "popularity_tag": "6天3板",
-      "concept_tags": [
-        "冰雪产业",
-        "啤酒概念"
-      ],
-      "analyse": "1、据同花顺iFinD数据，截至12月16日9时38分，峨眉山A此前5个交易日累计上涨46.86%、此前20个交易日累计上涨56.69%，公司当日开盘报15.4元、跌8.67%，截至9时38分报14.54元，高位回落。\n2、据同花顺iFinD数据，截至12月16日9时38分，旅游及酒店板块涨跌幅为-2.64%，自然景点板块涨跌幅为-3.12%，西安饮食触及跌停，桂林旅游、曲江文旅、西藏旅游等跟跌，公司跟随板块调整。\n3、据2026年12月16日股票交易异常波动公告，公司股票连续三个交易日收盘价格涨幅偏离值累计超过20%，截至2026年12月14日公司静态市盈率36.02倍高于所属公共设施管理业30.31倍平均水平，2026年12月14日、12月15日换手率分别为31.88%、37.07%，换手率较高。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 15,
-      "code": "600376",
-      "name": "首开股份",
-      "price": 3.17,
-      "turnover": 1.81,
-      "change_pct": 10.07,
-      "hot_value": "362455.0",
-      "rank_chg": 0,
-      "popularity_tag": "3天3板",
-      "concept_tags": [
-        "物业管理",
-        "租售同权"
-      ],
-      "analyse": "1、据2026年12月10日公告，公司拟面向专业投资者非公开发行公司债券，票面总额不超过188亿元，募集资金用于偿还到期、回售或赎回的公司债券及阶段性补充流动资金，该议案尚需股东会审议；据上海证券报2026年12月13日报道，沪深北交易所发布通知明确住宅开发企业可发行公司债券偿还存量债券，房企融资逻辑转向项目质量。\n2、据2026年8月25日半年报，公司主营房地产开发、物业经营及城市更新，拟售、在售主要项目142个，总建筑面积超过4140万平方米。\n3、据中新经纬2026年8月12日报道，首开股份间接持有宇树科技约0.3%股权。\n4、据2026年4月23日年报，公司控股股东首开集团为北京市属重要企业，主体信用评级保持AAA级。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 16,
       "code": "002685",
       "name": "华东重机",
       "price": 8.33,
-      "turnover": 1.71,
+      "turnover": 1.83,
       "change_pct": -10.04,
-      "hot_value": "359702.0",
+      "hot_value": "132268.0",
       "rank_chg": 0,
       "popularity_tag": "",
       "concept_tags": [
         "新型工业化",
         "传感器"
       ],
-      "analyse": "1、据2026年12月15日上市公告书，公司以简易程序向15名特定对象发行6389.50万股，发行价4.57元/股，募集资金总额2.92亿元，新增股份将于2026年12月21日上市，总股本由10.08亿股增至10.72亿股。\n2、据同花顺iFinD数据，华东重机此前20个交易日累计上涨38.21%，此前5个交易日累计上涨9.59%。\n3、据同花顺iFinD数据，12月16日工程机械板块跌0.02%（涨21家、跌13家），三一重工涨0.06%、徐工机械涨0.16%、中联重科涨0.65%；华东重机一字跌停报8.33元、跌10.04%，走势与板块明显脱钩。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 17,
-      "code": "000559",
-      "name": "万向钱潮",
-      "price": 12.03,
-      "turnover": 5.7,
-      "change_pct": -0.5,
-      "hot_value": "351220.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天1板",
-      "concept_tags": [
-        "人形机器人",
-        "机器人概念"
-      ],
       "analyse": "",
       "xueqiu_rank": 0,
       "browse_rank": 0
     },
     {
-      "rank": 18,
-      "code": "600839",
-      "name": "四川长虹",
-      "price": 6.56,
-      "turnover": 6.49,
-      "change_pct": -1.2,
-      "hot_value": "327498.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "华为欧拉",
-        "财税数字化"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 19,
-      "code": "003021",
-      "name": "兆威机电",
-      "price": 109.87,
-      "turnover": 8.88,
-      "change_pct": 10.0,
-      "hot_value": "303702.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天2板",
-      "concept_tags": [
-        "减速器",
-        "人形机器人"
-      ],
-      "analyse": "行业原因：\n12月14日，OpenAI发布Skydive。美国MIT孵化的机器人公司Tutor Intelligence展示了Skydive直接操控真实机械臂的测试，进一步验证通用大模型向物理世界延伸的潜力。\n公司原因：\n1、据2026年12月14日财闻报道，公司全球首创“关节内嵌全动力单元”架构，灵巧手可提供17至20个主动自由度，已推出LM06、DM17、B20等四款产品，多项核心零部件市占率领跑全国。\n2、据2026年11月26日互动易，公司重点聚焦机器人手部及其运动执行部件，整手产品覆盖全驱动与欠驱动两种技术路线，核心驱动模组采用高度集成的机电一体化设计。\n3、据2026年8月15日半年报，公司构建“传动系统+微电机系统+电控系统”协同创新体系，产品应用于智能汽车、机器人等领域，与博世、华为、比亚迪、小米等企业保持合作。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 20,
-      "code": "600396",
-      "name": "华电辽能",
-      "price": 9.11,
-      "turnover": 12.7,
-      "change_pct": -9.44,
-      "hot_value": "297070.0",
-      "rank_chg": 0,
-      "popularity_tag": "4天2板",
-      "concept_tags": [
-        "碳中和",
-        "储能"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 21,
-      "code": "002642",
-      "name": "荣联科技",
-      "price": 11.2,
-      "turnover": 25.1,
-      "change_pct": -9.97,
-      "hot_value": "291992.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "华为鲲鹏",
-        "数据安全"
-      ],
-      "analyse": "1、据2026年12月5日异常波动公告，公司仅收到《成交通知函》尚未签署正式合同，该项目预计对2026年度经营业绩不产生直接影响，公司市盈率显著偏离行业平均水平，此前股票价格涨幅较大。\n2、据同花顺iFinD数据，荣联科技此前20个交易日累计上涨88.48%。\n3、据同花顺iFind数据，截至2026年12月15日收盘，荣联科技市盈率TTM为453.47倍，位于94.6%历史分位，处于历史高位区间。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 22,
-      "code": "000555",
-      "name": "神州信息",
-      "price": 12.56,
-      "turnover": 19.14,
-      "change_pct": -9.96,
-      "hot_value": "279969.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "数字货币",
-        "跨境支付(CIPS)"
-      ],
-      "analyse": "1、据2026年12月16日快讯，量子科技板块低开延续调整，长虹美菱、东信和平、吉大正元触及跌停，信雅达、神州信息、电科网安、电子城、格尔软件跟跌。\n2、据同花顺iFinD数据，神州信息此前20个交易日累计上涨54.66%。\n3、据证券时报2026年12月14日报道，深证成指样本股于12月14日实施定期调整，神州信息被调出样本股。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 23,
-      "code": "603316",
-      "name": "诚邦股份",
-      "price": 13.28,
-      "turnover": 21.43,
-      "change_pct": 3.59,
-      "hot_value": "275602.0",
-      "rank_chg": 0,
-      "popularity_tag": "7天4板",
-      "concept_tags": [
-        "存储芯片",
-        "芯片概念"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 24,
-      "code": "600280",
-      "name": "中央商场",
-      "price": 3.37,
-      "turnover": 18.23,
-      "change_pct": 6.31,
-      "hot_value": "264297.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "物业管理"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 25,
-      "code": "002045",
-      "name": "国光电器",
-      "price": 11.13,
-      "turnover": 4.77,
-      "change_pct": 9.98,
-      "hot_value": "262047.0",
-      "rank_chg": 0,
-      "popularity_tag": "首板涨停",
-      "concept_tags": [
-        "智能音箱",
-        "元宇宙"
-      ],
-      "analyse": "1、据2026年12月15日中国证券报报道，AI眼镜市场热度升温，上半年全球出货量420万副、同比增长127%；据2026年8月25日半年报，公司重点发展AI眼镜、AI耳机、VR/AR等智能硬件产品，构建从上游核心零部件到下游整机组装的全链条垂直整合体系。\n2、据2026年12月8日公告，公司推出2026年限制性股票激励计划，拟授予1676.20万股、授予价4.52元/股，首次授予216人，考核触发值含2027年归母净利润扭亏为盈或营收较2026年增长8%。\n3、据2026年9月15日投资者关系活动记录表，公司新增智能穿戴设备整机组装业务，涉及AI眼镜、AI耳机等产品，目前该业务尚处起步阶段。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 26,
-      "code": "688836",
-      "name": "宇树科技",
-      "price": 758.1,
-      "turnover": 14.11,
-      "change_pct": 3.43,
-      "hot_value": "253981.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "人形机器人",
-        "科创次新股"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 27,
-      "code": "002456",
-      "name": "欧菲光",
-      "price": 5.88,
-      "turnover": 5.93,
-      "change_pct": 3.16,
-      "hot_value": "235626.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "星闪概念",
-        "长安汽车概念"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 28,
+      "rank": 15,
       "code": "002268",
       "name": "电科网安",
-      "price": 23.9,
-      "turnover": 16.98,
-      "change_pct": 2.58,
-      "hot_value": "232685.0",
+      "price": 23.65,
+      "turnover": 20.81,
+      "change_pct": 1.5,
+      "hot_value": "128575.0",
       "rank_chg": 0,
       "popularity_tag": "10天5板",
       "concept_tags": [
@@ -507,1021 +274,31 @@
       "browse_rank": 0
     },
     {
-      "rank": 29,
-      "code": "000592",
-      "name": "平潭发展",
-      "price": 6.96,
-      "turnover": 6.81,
-      "change_pct": 1.75,
-      "hot_value": "221258.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "福建自贸区",
-        "海峡两岸"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 30,
-      "code": "600877",
-      "name": "电科芯片",
-      "price": 12.45,
-      "turnover": 5.67,
+      "rank": 16,
+      "code": "002045",
+      "name": "国光电器",
+      "price": 11.13,
+      "turnover": 4.9,
       "change_pct": 9.98,
-      "hot_value": "216921.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天2板",
-      "concept_tags": [
-        "MCU芯片",
-        "卫星导航"
-      ],
-      "analyse": "1、据2026年4月29日年报，公司主营业务为硅基模拟半导体芯片及应用产品的设计、研发、制造、测试、销售，控股股东为中国电科全资子公司，在产业链核心环节提供供应链保障。\n2、据2026年4月29日年报，公司发布双模语音卫星通信射频基带一体化SoC芯片，成功配套荣耀Magic8 RSR旗舰手机；北斗短报文SoC芯片已推广至多家国内主流手机厂商并应用于多款智能手机和智能手表产品。\n3、据2026年8月25日半年报，公司低功耗八波束八通道波束赋形接收/发射芯片实现批量供货，Ka频段低噪声放大器噪声系数低至1.2dB，推出针对宽带卫星互联网终端的套片解决方案；星载Ku波段多通道波束赋形芯片进入用户导入阶段。\n4、公司控股股东为中电科芯片技术(集团)有限公司 ，实控人中国电子科技集团有限公司。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 31,
-      "code": "600903",
-      "name": "贵州燃气",
-      "price": 6.5,
-      "turnover": 9.96,
-      "change_pct": 5.69,
-      "hot_value": "201798.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天1板",
-      "concept_tags": [
-        "天然气",
-        "页岩气"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 32,
-      "code": "002472",
-      "name": "双环传动",
-      "price": 49.61,
-      "turnover": 10.09,
-      "change_pct": 9.64,
-      "hot_value": "190422.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "减速器",
-        "机器人概念"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 33,
-      "code": "300502",
-      "name": "新易盛",
-      "price": 198.38,
-      "turnover": 6.3,
-      "change_pct": 4.97,
-      "hot_value": "183449.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "共封装光学(CPO)",
-        "5G"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 6,
-      "browse_rank": 0
-    },
-    {
-      "rank": 34,
-      "code": "600641",
-      "name": "先导基电",
-      "price": 32.71,
-      "turnover": 9.48,
-      "change_pct": -1.51,
-      "hot_value": "174226.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天1板",
-      "concept_tags": [
-        "存储芯片",
-        "第三代半导体"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 35,
-      "code": "000521",
-      "name": "长虹美菱",
-      "price": 5.31,
-      "turnover": 17.63,
-      "change_pct": -8.29,
-      "hot_value": "173635.0",
-      "rank_chg": 0,
-      "popularity_tag": "9天5板",
-      "concept_tags": [
-        "高股息精选",
-        "血氧仪"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 36,
-      "code": "603370",
-      "name": "华新精科",
-      "price": 34.3,
-      "turnover": 24.66,
-      "change_pct": -6.23,
-      "hot_value": "163968.0",
-      "rank_chg": 0,
-      "popularity_tag": "6天4板",
-      "concept_tags": [
-        "人形机器人",
-        "工业母机"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 37,
-      "code": "605011",
-      "name": "杭州热电",
-      "price": 17.01,
-      "turnover": 7.27,
-      "change_pct": -5.71,
-      "hot_value": "160489.0",
-      "rank_chg": 0,
-      "popularity_tag": "4天2板",
-      "concept_tags": [
-        "绿色电力",
-        "国企改革"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 38,
-      "code": "601579",
-      "name": "会稽山",
-      "price": 23.94,
-      "turnover": 11.5,
-      "change_pct": -5.45,
-      "hot_value": "159493.0",
-      "rank_chg": 0,
-      "popularity_tag": "8天4板",
-      "concept_tags": [
-        "白酒概念",
-        "共同富裕示范区"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 39,
-      "code": "002164",
-      "name": "宁波东力",
-      "price": 25.24,
-      "turnover": 12.01,
-      "change_pct": -0.12,
-      "hot_value": "157314.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "减速器",
-        "人形机器人"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 40,
-      "code": "002077",
-      "name": "大港股份",
-      "price": 14.2,
-      "turnover": 13.67,
-      "change_pct": 0.92,
-      "hot_value": "156732.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天1板",
-      "concept_tags": [
-        "汽车芯片",
-        "存储芯片"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 41,
-      "code": "000678",
-      "name": "襄阳轴承",
-      "price": 16.89,
-      "turnover": 15.47,
-      "change_pct": -2.71,
-      "hot_value": "155454.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "减速器",
-        "农机"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 42,
-      "code": "000066",
-      "name": "中国长城",
-      "price": 12.8,
-      "turnover": 4.34,
-      "change_pct": -2.66,
-      "hot_value": "154262.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "量子科技",
-        "国产操作系统"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 43,
-      "code": "300308",
-      "name": "中际旭创",
-      "price": 440.7,
-      "turnover": 3.5,
-      "change_pct": 5.36,
-      "hot_value": "154094.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "共封装光学(CPO)",
-        "F5G概念"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 1,
-      "browse_rank": 0
-    },
-    {
-      "rank": 44,
-      "code": "605488",
-      "name": "福莱新材",
-      "price": 53.3,
-      "turnover": 15.19,
-      "change_pct": -3.7,
-      "hot_value": "152794.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天1板",
-      "concept_tags": [
-        "人形机器人",
-        "苹果概念"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 45,
-      "code": "300115",
-      "name": "长盈精密",
-      "price": 28.28,
-      "turnover": 5.79,
-      "change_pct": 4.09,
-      "hot_value": "152448.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "减速器",
-        "人形机器人"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 46,
-      "code": "301313",
-      "name": "凡拓数创",
-      "price": 73.36,
-      "turnover": 33.77,
-      "change_pct": -8.98,
-      "hot_value": "150382.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "空间计算",
-        "智谱AI"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 47,
-      "code": "601777",
-      "name": "千里科技",
-      "price": 6.78,
-      "turnover": 0.37,
-      "change_pct": 10.06,
-      "hot_value": "149052.0",
+      "hot_value": "118515.0",
       "rank_chg": 0,
       "popularity_tag": "首板涨停",
       "concept_tags": [
-        "两轮车",
-        "无人驾驶"
-      ],
-      "analyse": "1、据2026年12月15日公告，公司第六届董事会第四十二次会议审议通过2027年度日常关联交易预计额度不超139.68亿元、为控股子公司提供担保额度不超9.7亿元等议案。\n2、据2026年12月15日公告，控股股东满江红基金存续期于12月14日届满，各合伙人正履行内部决策程序，预计15个自然日内获最终表决结果。\n3、据2026年8月25日半年报，公司面向整车企业提供L2至L4全栈智能辅助驾驶方案，“千里浩瀚G-ASD4.0”已搭载于极氪、领克、银河、Smart等品牌，覆盖16款主流车型。\n4、据2026年8月25日半年报，公司摩托车板块围绕“电动化、国际化”发展路线，布局巡航、跨界踏板、复古踏板、拉力车四大品类，报告期内新推出V400、K29、繁花、新款KPT等产品。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 48,
-      "code": "000525",
-      "name": "红太阳",
-      "price": 4.85,
-      "turnover": 14.59,
-      "change_pct": -10.02,
-      "hot_value": "147607.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "草甘膦",
-        "NMN概念"
-      ],
-      "analyse": "1、据同花顺iFinD数据，截至12月16日9时27分，红太阳开盘报4.9元、跌9.09%，草甘膦板块涨跌幅为-0.79%，红太阳下跌9.09%，国光股份、新安股份、安道麦A等跟跌。\n2、据同花顺iFinD数据，红太阳此前20个交易日累计上涨20.31%，短期积累较大涨幅后出现回调。\n3、据同花顺iFinD数据，截至12月16日9时27分，农村电商板块涨跌幅为-1.09%，红太阳下跌9.09%，德生科技大跌5.63%，南宁百货、合百集团、芭田股份等跟跌。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 49,
-      "code": "002384",
-      "name": "东山精密",
-      "price": 76.7,
-      "turnover": 7.09,
-      "change_pct": 3.49,
-      "hot_value": "146547.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "共封装光学(CPO)",
-        "光纤概念"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 50,
-      "code": "603119",
-      "name": "浙江荣泰",
-      "price": 66.59,
-      "turnover": 8.7,
-      "change_pct": 7.55,
-      "hot_value": "146263.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天1板",
-      "concept_tags": [
-        "减速器",
-        "人形机器人"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 51,
-      "code": "601086",
-      "name": "国芳集团",
-      "price": 10.63,
-      "turnover": 5.8,
-      "change_pct": -9.99,
-      "hot_value": "146212.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "IP经济(谷子经济)",
-        "西部大开发"
-      ],
-      "analyse": "1、据同花顺iFinD数据，截至12月16日9时28分，零售板块涨跌幅为-1.42%，国芳集团下跌9.14%，中百集团大跌6.39%，中兴商业、茂业商业、南宁百货等跟跌，板块内近5只个股跌超5%。\n2、据同花顺iFinD数据，国芳集团此前5个交易日累计上涨7.95%，此前20个交易日累计上涨13.78%。\n3、据同花顺iFinD数据，截至2026年12月14日收盘，国芳集团市盈率TTM为76.25倍，位于87.4%历史分位，处于历史高位区间，当日值较行业估值高62.8倍。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 52,
-      "code": "000034",
-      "name": "神州数码",
-      "price": 24.54,
-      "turnover": 12.97,
-      "change_pct": -1.29,
-      "hot_value": "145696.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "华为昇腾",
-        "网络安全"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 53,
-      "code": "605179",
-      "name": "一鸣食品",
-      "price": 22.04,
-      "turnover": 6.49,
-      "change_pct": -6.09,
-      "hot_value": "141996.0",
-      "rank_chg": 0,
-      "popularity_tag": "7天4板",
-      "concept_tags": [
-        "乳业",
-        "三胎概念"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 54,
-      "code": "601127",
-      "name": "赛力斯",
-      "price": 44.57,
-      "turnover": 2.45,
-      "change_pct": -1.78,
-      "hot_value": "141240.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天1板",
-      "concept_tags": [
-        "飞行汽车(eVTOL)",
-        "人工智能"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 55,
-      "code": "600467",
-      "name": "好当家",
-      "price": 3.36,
-      "turnover": 14.08,
-      "change_pct": -9.92,
-      "hot_value": "138791.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "中韩自贸区",
-        "预制菜"
-      ],
-      "analyse": "1、据同花顺iFinD数据，截至12月16日9时32分，水产养殖板块涨跌幅为-3.68%，好当家下跌8.58%，獐子岛跌2.75%，国联水产等跟跌。\n2、据同花顺iFinD数据，好当家此前5个交易日累计上涨13.72%，此前20个交易日累计上涨35.64%。\n3、据2026年11月27日股票交易异常波动公告，公司提示估值水平显著高于同行业平均水平，截至2026年11月26日公司PETTM163.96倍，同行业可比公司均值48.20倍。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 56,
-      "code": "603890",
-      "name": "春秋电子",
-      "price": 13.27,
-      "turnover": 12.16,
-      "change_pct": -0.67,
-      "hot_value": "137504.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "液冷服务器",
-        "富士康概念"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 57,
-      "code": "002133",
-      "name": "广宇集团",
-      "price": 2.77,
-      "turnover": 5.74,
-      "change_pct": 9.92,
-      "hot_value": "135473.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天2板",
-      "concept_tags": [
-        "物业管理",
-        "养老概念"
-      ],
-      "analyse": "行业原因：\n12月14日，OpenAI发布Skydive。美国MIT孵化的机器人公司Tutor Intelligence展示了Skydive直接操控真实机械臂的测试，进一步验证通用大模型向物理世界延伸的潜力。\n公司原因：\n1、据2025年4月26日官微，公司旗下广宇安诺在康养产业博览会展示外骨骼机器人、智能康复护理机器人等产品，多家机构当场达成合作意向。\n2、据2026年8月29日半年报，公司聚焦康养机构全场景运营，提供定位设计、建设改造、供应链配套及运营输出全流程一体化解决方案，以“安诺新程医康养综合体”为核心载体加速品牌布局。\n3、据2026年12月2日公告，截至2026年11月30日，公司以集中竞价方式回购股份9091300股，占总股本1.17%，成交总金额24082119元。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 58,
-      "code": "000656",
-      "name": "金科股份",
-      "price": 0.63,
-      "turnover": 0.6,
-      "change_pct": -10.0,
-      "hot_value": "135058.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "托育服务",
-        "物业管理"
-      ],
-      "analyse": "1、据2026年12月16日公告，截至2026年12月15日公司股票收盘价已连续十五个交易日均低于1元，按规则连续二十个交易日收盘价均低于1元将被终止上市，今日披露第七次可能因股价低于面值被终止上市的风险提示。\n2、据同花顺iFinD数据，截至12月16日9时26分，房地产板块涨跌幅为-0.53%，板块内近3只个股跌超5%，公司跟跌。\n3、据2026年12月15日公告，公司股票12月14日、15日连续2个交易日收盘价跌幅偏离值累计超过20%，属股票交易异常波动情形。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 59,
-      "code": "002576",
-      "name": "通达动力",
-      "price": 14.44,
-      "turnover": 15.32,
-      "change_pct": -1.57,
-      "hot_value": "132568.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天1板",
-      "concept_tags": [
-        "新能源汽车",
-        "风电"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 60,
-      "code": "002197",
-      "name": "证通电子",
-      "price": 8.11,
-      "turnover": 23.2,
-      "change_pct": -6.03,
-      "hot_value": "131883.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "数字水印",
-        "网络安全"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 61,
-      "code": "603629",
-      "name": "利通电子",
-      "price": 53.95,
-      "turnover": 10.15,
-      "change_pct": -9.95,
-      "hot_value": "130368.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "英伟达概念",
-        "OLED"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 62,
-      "code": "002281",
-      "name": "光迅科技",
-      "price": 105.77,
-      "turnover": 5.92,
-      "change_pct": -1.05,
-      "hot_value": "129089.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "F5G概念",
-        "共封装光学(CPO)"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 63,
-      "code": "002506",
-      "name": "协鑫集成",
-      "price": 1.81,
-      "turnover": 1.16,
-      "change_pct": -9.95,
-      "hot_value": "127475.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "BC电池",
-        "TOPCON电池"
-      ],
-      "analyse": "1、据2026年12月16日公告，公司、控股股东协鑫集团及实际控制人朱共山于2026年12月15日收到中国证监会《立案告知书》，因涉嫌信息披露违法违规被立案调查，公司尚未收到最终调查结论。\n2、据同花顺iFinD数据，截至12月16日9时27分，光伏电池组件板块涨跌幅为-1.76%，协鑫集成下跌9.95%，琏升科技跌1.75%，金刚光伏、东方日升、通灵股份等跟跌。\n3、据同花顺iFinD数据，截至12月16日9时27分，华为数字能源板块涨跌幅为-1.72%，协鑫集成下跌9.95%，易事特跌3.10%，创意信息、亨通光电、中天科技等跟跌。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 64,
-      "code": "002017",
-      "name": "东信和平",
-      "price": 15.81,
-      "turnover": 14.6,
-      "change_pct": 0.89,
-      "hot_value": "126665.0",
-      "rank_chg": 0,
-      "popularity_tag": "6天3板",
-      "concept_tags": [
-        "电子身份证",
-        "跨境支付(CIPS)"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 65,
-      "code": "002015",
-      "name": "协鑫能科",
-      "price": 10.11,
-      "turnover": 1.45,
-      "change_pct": -9.97,
-      "hot_value": "120760.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "算力租赁",
-        "云计算"
-      ],
-      "analyse": "1、据2026年12月16日公告，公司间接控股股东协鑫集团、实际控制人兼董事朱共山因涉嫌信息披露违法违规分别收到中国证监会《立案告知书》，公司称立案事项与本公司无关、不会对生产经营及管理活动产生影响。\n2、据同花顺iFinD数据，截至12月16日9时25分，算力租赁板块涨跌幅为-1.51%，协鑫能科下跌9.97%，常山北明、梦网科技、浙大网新触及跌停，板块内近8只个股跌超5%。\n3、据同花顺iFinD数据，截至12月16日9时25分，电力板块涨跌幅为-1.07%，协鑫能科下跌9.97%，大唐发电跌1.77%，红相股份、金开新能、立新能源等跟跌。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 66,
-      "code": "300058",
-      "name": "蓝色光标",
-      "price": 12.23,
-      "turnover": 5.32,
-      "change_pct": 2.26,
-      "hot_value": "120611.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "快手概念",
-        "小红书概念"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 67,
-      "code": "002708",
-      "name": "光洋股份",
-      "price": 30.27,
-      "turnover": 10.56,
-      "change_pct": 2.4,
-      "hot_value": "120174.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "减速器",
-        "人形机器人"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 68,
-      "code": "600126",
-      "name": "杭钢股份",
-      "price": 6.2,
-      "turnover": 6.02,
-      "change_pct": 3.69,
-      "hot_value": "119718.0",
-      "rank_chg": 0,
-      "popularity_tag": "4天2板",
-      "concept_tags": [
-        "算力租赁",
-        "国资云"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 69,
-      "code": "603893",
-      "name": "瑞芯微",
-      "price": 224.05,
-      "turnover": 3.95,
-      "change_pct": 1.0,
-      "hot_value": "119436.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
         "智能音箱",
-        "AI眼镜"
+        "元宇宙"
       ],
       "analyse": "",
       "xueqiu_rank": 0,
       "browse_rank": 0
     },
     {
-      "rank": 70,
-      "code": "002364",
-      "name": "中恒电气",
-      "price": 25.21,
-      "turnover": 11.88,
-      "change_pct": -3.04,
-      "hot_value": "118381.0",
-      "rank_chg": 0,
-      "popularity_tag": "3天2板",
-      "concept_tags": [
-        "5G",
-        "数据中心(AIDC)"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 71,
-      "code": "000572",
-      "name": "海马汽车",
-      "price": 3.14,
-      "turnover": 10.76,
-      "change_pct": -7.92,
-      "hot_value": "118200.0",
-      "rank_chg": 0,
-      "popularity_tag": "3天2板",
-      "concept_tags": [
-        "网约车",
-        "乡村振兴"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 72,
-      "code": "600206",
-      "name": "有研新材",
-      "price": 42.11,
-      "turnover": 4.77,
-      "change_pct": 0.33,
-      "hot_value": "117000.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "国家大基金持股",
-        "中芯国际概念"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 73,
-      "code": "603778",
-      "name": "ST国晟",
-      "price": 2.67,
-      "turnover": 19.84,
-      "change_pct": -10.1,
-      "hot_value": "115573.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "TOPCON电池",
-        "HJT电池"
-      ],
-      "analyse": "1、据2026年12月12日公告，公司光伏板块主要子公司自2026年9月8日起因无订单停产，截至公告日仍未恢复生产，触及生产经营受严重影响情形，12月9日起被实施其他风险警示，股票在风险警示板交易。\n2、据2026年12月12日公告，二级控股子公司安徽国晟新能源买卖合同纠纷一审被判支付货款1.1487亿元及违约金等，案件最终结果存在不确定性。\n3、据2026年12月15日龙虎榜数据，该股当日跌停，沪股通净卖出339.84万元，前五大营业部合计净卖出449.00万元。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 74,
-      "code": "603728",
-      "name": "鸣志电器",
-      "price": 60.45,
-      "turnover": 4.66,
-      "change_pct": 10.01,
-      "hot_value": "115004.0",
-      "rank_chg": 0,
-      "popularity_tag": "首板涨停",
-      "concept_tags": [
-        "减速器",
-        "人形机器人"
-      ],
-      "analyse": "行业原因：\n12月14日，OpenAI发布Skydive。美国MIT孵化的机器人公司Tutor Intelligence展示了Skydive直接操控真实机械臂的测试，进一步验证通用大模型向物理世界延伸的潜力。\n公司原因：\n1、据2026年11月11日三季度业绩说明会，公司在机器人领域已形成覆盖电机、驱动、传动和反馈的产品平台，具备为灵巧手、运动关节及轮式移动底盘定向开发、批量配套产品及模组的能力，相关产品围绕无框电机、空心杯及微型伺服电机、编码器、微型减速机及丝杠、一体化关节模组等展开。\n2、据2026年4月25日年报，公司无刷电机模组、无齿槽空心杯模组、无框和交流伺服电机及驱动与控制系统、精密减速机和精密丝杠传动模组等产品广泛适用于人形机器人灵巧手、关节电机模组、轮式底盘等运动控制模块；控制电机及其驱动系统业务在机器人应用领域营业收入同比增长约22%。\n3、据2026年10月28日三季报，公司前三季度营收24.80亿元，同比增长21.40%；归母净利润1.00亿元，同比增长101.05%。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 75,
-      "code": "002771",
-      "name": "真视通",
-      "price": 13.38,
-      "turnover": 20.85,
-      "change_pct": -10.02,
-      "hot_value": "114241.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "在线教育",
-        "算力租赁"
-      ],
-      "analyse": "1、据同花顺iFinD数据，2026年12月16日算力租赁板块低开调整，浙大网新、协鑫能科、梦网科技、常山北明触及跌停，真视通跟跌。\n2、据2026年12月4日股票交易异常波动公告，公司前期累计涨幅较大，近期出现回落，股价短期波动幅度较大；据同花顺iFinD数据，此前20个交易日累计上涨25.17%。\n3、据2026年10月27日三季报，公司前三季度营收1.34亿元，同比下降37.43%，归母净利润亏损3608.73万元。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 76,
-      "code": "000759",
-      "name": "中百集团",
-      "price": 5.36,
-      "turnover": 17.34,
-      "change_pct": -9.92,
-      "hot_value": "114156.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "免税店",
-        "预制菜"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 77,
-      "code": "603400",
-      "name": "华之杰",
-      "price": 35.96,
-      "turnover": 22.44,
-      "change_pct": 5.45,
-      "hot_value": "113277.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天1板",
-      "concept_tags": [
-        "消费电子概念",
-        "液冷服务器"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 78,
-      "code": "002241",
-      "name": "歌尔股份",
-      "price": 22.38,
-      "turnover": 3.08,
-      "change_pct": 2.9,
-      "hot_value": "108165.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "智能音箱",
-        "无线耳机"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 79,
-      "code": "300394",
-      "name": "天孚通信",
-      "price": 153.71,
-      "turnover": 5.66,
-      "change_pct": 6.88,
-      "hot_value": "107894.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "共封装光学(CPO)",
-        "光纤概念"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 80,
-      "code": "000993",
-      "name": "闽东电力",
-      "price": 12.51,
-      "turnover": 14.87,
-      "change_pct": -4.5,
-      "hot_value": "107149.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "绿色电力",
-        "风电"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 81,
-      "code": "603191",
-      "name": "望变电气",
-      "price": 12.11,
-      "turnover": 14.39,
-      "change_pct": -9.96,
-      "hot_value": "106673.0",
-      "rank_chg": 0,
-      "popularity_tag": "5天3板",
-      "concept_tags": [
-        "雅下水电概念",
-        "智能电网"
-      ],
-      "analyse": "1、据2026年12月15日股票交易风险提示公告，公司2026年12月10日披露收购四川元启星光数字能源科技有限公司60%股权暨关联交易事项，标的公司在业务模式、管理体系和客户结构等方面与公司现有业务存在差异，收购完成后可能面临整合风险、经营管理风险、交易对方业绩承诺不达标风险及商誉减值风险。\n2、据同花顺iFinD数据，望变电气此前5个交易日累计上涨33.96%，此前20个交易日累计上涨24.31%。\n3、据同花顺iFinD数据，截至12月16日9时26分，电网设备板块涨跌幅为-0.82%，望变电气下跌9.96%。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 82,
-      "code": "002058",
-      "name": "紫竹高科",
-      "price": 22.6,
-      "turnover": 21.45,
-      "change_pct": 5.07,
-      "hot_value": "105524.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天1板",
-      "concept_tags": [
-        "固态电池",
-        "锂电池概念"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 83,
-      "code": "600712",
-      "name": "南宁百货",
-      "price": 4.97,
-      "turnover": 7.82,
-      "change_pct": -9.96,
-      "hot_value": "103357.0",
-      "rank_chg": 0,
-      "popularity_tag": "7天4板",
-      "concept_tags": [
-        "免税店",
-        "农村电商"
-      ],
-      "analyse": "1、据同花顺iFinD数据，截至12月16日9时30分，零售板块涨跌幅为-1.73%，南宁百货下跌8.88%，中兴商业大跌8.66%，国芳集团、中百集团、宁波中百等跟跌，板块内近7只个股跌超5%。\n2、据同花顺iFinD数据，南宁百货此前5个交易日累计上涨21.59%，此前20个交易日累计上涨21.32%。\n3、据2026年12月15日公告，公司公开挂牌转让南宁医药46.26%股权，截至12月15日首次挂牌期满20个工作日尚未征集到意向受让方，自12月16日起底价变更为3752.63万元，继续挂牌。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 84,
-      "code": "002371",
-      "name": "北方华创",
-      "price": 556.88,
-      "turnover": 1.43,
-      "change_pct": -0.15,
-      "hot_value": "102683.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "国家大基金持股",
-        "中芯国际概念"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 85,
+      "rank": 17,
       "code": "002579",
       "name": "中京电子",
-      "price": 15.68,
-      "turnover": 28.43,
-      "change_pct": 6.16,
-      "hot_value": "102679.0",
+      "price": 15.65,
+      "turnover": 32.17,
+      "change_pct": 5.96,
+      "hot_value": "116918.0",
       "rank_chg": 0,
       "popularity_tag": "",
       "concept_tags": [
@@ -1533,35 +310,125 @@
       "browse_rank": 0
     },
     {
-      "rank": 86,
-      "code": "002131",
-      "name": "利欧股份",
-      "price": 4.01,
-      "turnover": 3.43,
-      "change_pct": -0.5,
-      "hot_value": "102395.0",
+      "rank": 18,
+      "code": "000721",
+      "name": "西安饮食",
+      "price": 8.97,
+      "turnover": 9.22,
+      "change_pct": -10.03,
+      "hot_value": "116184.0",
       "rank_chg": 0,
-      "popularity_tag": "",
+      "popularity_tag": "8天6板",
       "concept_tags": [
-        "小红书概念",
-        "快手概念"
+        "预制菜",
+        "职业教育"
       ],
       "analyse": "",
       "xueqiu_rank": 0,
       "browse_rank": 0
     },
     {
-      "rank": 87,
-      "code": "002931",
-      "name": "锋龙股份",
-      "price": 51.33,
-      "turnover": 11.67,
-      "change_pct": 1.93,
-      "hot_value": "102332.0",
+      "rank": 19,
+      "code": "000530",
+      "name": "冰山冷热",
+      "price": 11.13,
+      "turnover": 11.48,
+      "change_pct": -10.02,
+      "hot_value": "109689.0",
       "rank_chg": 0,
       "popularity_tag": "",
       "concept_tags": [
-        "长安汽车概念",
+        "无人零售",
+        "冰雪产业"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 20,
+      "code": "002009",
+      "name": "天奇股份",
+      "price": 17.42,
+      "turnover": 16.54,
+      "change_pct": 9.97,
+      "hot_value": "107097.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "人形机器人",
+        "新型工业化"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 21,
+      "code": "002261",
+      "name": "拓维信息",
+      "price": 26.87,
+      "turnover": 16.64,
+      "change_pct": 3.31,
+      "hot_value": "105159.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "华为盘古",
+        "华为昇腾"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 22,
+      "code": "600171",
+      "name": "上海贝岭",
+      "price": 25.25,
+      "turnover": 16.14,
+      "change_pct": -1.14,
+      "hot_value": "104041.0",
+      "rank_chg": 0,
+      "popularity_tag": "2天1板",
+      "concept_tags": [
+        "MCU芯片",
+        "汽车芯片"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 23,
+      "code": "002212",
+      "name": "天融信",
+      "price": 6.97,
+      "turnover": 8.54,
+      "change_pct": 9.94,
+      "hot_value": "102363.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "电子身份证",
+        "财税数字化"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 24,
+      "code": "002472",
+      "name": "双环传动",
+      "price": 49.78,
+      "turnover": 10.87,
+      "change_pct": 10.01,
+      "hot_value": "102100.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "减速器",
         "机器人概念"
       ],
       "analyse": "",
@@ -1569,193 +436,103 @@
       "browse_rank": 0
     },
     {
-      "rank": 88,
-      "code": "300278",
-      "name": "华昌达",
-      "price": 4.24,
-      "turnover": 13.91,
-      "change_pct": 2.91,
-      "hot_value": "99280.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天1板",
-      "concept_tags": [
-        "人形机器人",
-        "新型工业化"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 89,
-      "code": "600172",
-      "name": "黄河旋风",
-      "price": 9.63,
-      "turnover": 5.6,
-      "change_pct": -4.08,
-      "hot_value": "97184.0",
+      "rank": 25,
+      "code": "002642",
+      "name": "荣联科技",
+      "price": 11.2,
+      "turnover": 25.65,
+      "change_pct": -9.97,
+      "hot_value": "99760.0",
       "rank_chg": 0,
       "popularity_tag": "",
       "concept_tags": [
-        "培育钻石",
-        "第三代半导体"
+        "华为鲲鹏",
+        "数据安全"
       ],
       "analyse": "",
       "xueqiu_rank": 0,
       "browse_rank": 0
     },
     {
-      "rank": 90,
-      "code": "603466",
-      "name": "风语筑",
-      "price": 14.84,
-      "turnover": 15.36,
-      "change_pct": -4.32,
-      "hot_value": "96680.0",
+      "rank": 26,
+      "code": "300308",
+      "name": "中际旭创",
+      "price": 445.0,
+      "turnover": 4.3,
+      "change_pct": 6.41,
+      "hot_value": "99740.0",
       "rank_chg": 0,
       "popularity_tag": "",
       "concept_tags": [
-        "AI视频",
-        "文化传媒概念"
+        "共封装光学(CPO)",
+        "F5G概念"
       ],
       "analyse": "",
       "xueqiu_rank": 0,
       "browse_rank": 0
     },
     {
-      "rank": 91,
-      "code": "601991",
-      "name": "大唐发电",
-      "price": 4.36,
-      "turnover": 1.85,
-      "change_pct": -3.75,
-      "hot_value": "96524.0",
+      "rank": 27,
+      "code": "002133",
+      "name": "广宇集团",
+      "price": 2.77,
+      "turnover": 5.82,
+      "change_pct": 9.92,
+      "hot_value": "99093.0",
       "rank_chg": 0,
-      "popularity_tag": "",
+      "popularity_tag": "2天2板",
       "concept_tags": [
-        "超超临界发电",
-        "绿色电力"
+        "物业管理",
+        "养老概念"
       ],
       "analyse": "",
       "xueqiu_rank": 0,
       "browse_rank": 0
     },
     {
-      "rank": 92,
-      "code": "002432",
-      "name": "九安医疗",
-      "price": 56.97,
-      "turnover": 9.25,
-      "change_pct": 1.23,
-      "hot_value": "96143.0",
+      "rank": 28,
+      "code": "000888",
+      "name": "峨眉山A",
+      "price": 14.33,
+      "turnover": 15.48,
+      "change_pct": -9.99,
+      "hot_value": "98944.0",
       "rank_chg": 0,
-      "popularity_tag": "4天2板",
+      "popularity_tag": "6天3板",
       "concept_tags": [
-        "血氧仪",
-        "智能穿戴"
+        "冰雪产业",
+        "啤酒概念"
       ],
       "analyse": "",
       "xueqiu_rank": 0,
       "browse_rank": 0
     },
     {
-      "rank": 93,
-      "code": "300508",
-      "name": "维宏股份",
-      "price": 53.75,
-      "turnover": 23.02,
-      "change_pct": 17.38,
-      "hot_value": "93986.0",
+      "rank": 29,
+      "code": "600719",
+      "name": "大连热电",
+      "price": 7.74,
+      "turnover": 30.72,
+      "change_pct": 3.75,
+      "hot_value": "95289.0",
       "rank_chg": 0,
-      "popularity_tag": "",
+      "popularity_tag": "4天3板",
       "concept_tags": [
-        "人形机器人",
-        "机器视觉"
+        "国企改革",
+        "大连自贸区"
       ],
       "analyse": "",
       "xueqiu_rank": 0,
       "browse_rank": 0
     },
     {
-      "rank": 94,
-      "code": "002747",
-      "name": "埃斯顿",
-      "price": 28.93,
-      "turnover": 8.47,
-      "change_pct": 3.03,
-      "hot_value": "93118.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "人形机器人",
-        "工业母机"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 95,
-      "code": "000890",
-      "name": "法尔胜",
-      "price": 5.94,
-      "turnover": 18.79,
-      "change_pct": -8.19,
-      "hot_value": "90924.0",
-      "rank_chg": 0,
-      "popularity_tag": "2天1板",
-      "concept_tags": [
-        "污水处理",
-        "净水概念"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 96,
-      "code": "002009",
-      "name": "天奇股份",
-      "price": 17.42,
-      "turnover": 16.12,
-      "change_pct": 9.97,
-      "hot_value": "89777.0",
-      "rank_chg": 0,
-      "popularity_tag": "首板涨停",
-      "concept_tags": [
-        "人形机器人",
-        "新型工业化"
-      ],
-      "analyse": "行业原因：\n12月14日，OpenAI发布Skydive。美国MIT孵化的机器人公司Tutor Intelligence展示了Skydive直接操控真实机械臂的测试，进一步验证通用大模型向物理世界延伸的潜力。\n公司原因：\n1、据2026年10月27日三季报及2026年7月29日互动易，公司具身智能业务聚焦工业级解决方案，主导建设的“江苏省具身智能机器人工业数据采集与实训中心”已搭建36个一级应用场景、163个二级细分场景，累计沉淀近2万小时多模态数据；与优必选合资优奇智能持股22.4910%、与银河通用合资天奇银河持股55%。\n2、据2026年12月12日公告，控股子公司天奇金泰阁以增资扩股方式引入天齐锂业香港，后者以6000万元认购增资后3.70%股权，天奇金泰阁A轮累计融资2.7亿元；据2026年4月13日募集说明书，公司三元电池回收技术钴镍平均回收率达98.5%、锂平均回收率超92%。\n\n（免责声明：本内容由AI技术搜集公开信息总结生成，仅供参考，不构成投资建议，以上市公司公告为准）",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 97,
-      "code": "002724",
-      "name": "海洋王",
-      "price": 9.4,
-      "turnover": 15.29,
-      "change_pct": 0.75,
-      "hot_value": "88448.0",
-      "rank_chg": 0,
-      "popularity_tag": "",
-      "concept_tags": [
-        "军工",
-        "无人机"
-      ],
-      "analyse": "",
-      "xueqiu_rank": 0,
-      "browse_rank": 0
-    },
-    {
-      "rank": 98,
+      "rank": 30,
       "code": "603232",
       "name": "格尔软件",
-      "price": 20.35,
-      "turnover": 27.02,
-      "change_pct": 8.94,
-      "hot_value": "87776.0",
+      "price": 20.38,
+      "turnover": 29.9,
+      "change_pct": 9.1,
+      "hot_value": "90517.0",
       "rank_chg": 0,
       "popularity_tag": "",
       "concept_tags": [
@@ -1767,18 +544,1241 @@
       "browse_rank": 0
     },
     {
-      "rank": 99,
-      "code": "002475",
-      "name": "立讯精密",
-      "price": 47.33,
-      "turnover": 1.19,
-      "change_pct": 3.34,
-      "hot_value": "87602.0",
+      "rank": 31,
+      "code": "000823",
+      "name": "超声电子",
+      "price": 20.8,
+      "turnover": 23.54,
+      "change_pct": 6.01,
+      "hot_value": "88239.0",
       "rank_chg": 0,
       "popularity_tag": "",
       "concept_tags": [
-        "同花顺果指数",
-        "无线耳机"
+        "PCB概念",
+        "共封装光学(CPO)"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 32,
+      "code": "002384",
+      "name": "东山精密",
+      "price": 77.12,
+      "turnover": 8.6,
+      "change_pct": 4.06,
+      "hot_value": "87606.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "共封装光学(CPO)",
+        "光纤概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 33,
+      "code": "002506",
+      "name": "协鑫集成",
+      "price": 1.81,
+      "turnover": 1.28,
+      "change_pct": -9.95,
+      "hot_value": "86382.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "BC电池",
+        "TOPCON电池"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 34,
+      "code": "600839",
+      "name": "四川长虹",
+      "price": 6.56,
+      "turnover": 7.94,
+      "change_pct": -1.2,
+      "hot_value": "85878.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "华为欧拉",
+        "财税数字化"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 35,
+      "code": "002017",
+      "name": "东信和平",
+      "price": 16.16,
+      "turnover": 16.87,
+      "change_pct": 3.13,
+      "hot_value": "84790.0",
+      "rank_chg": 0,
+      "popularity_tag": "6天3板",
+      "concept_tags": [
+        "电子身份证",
+        "跨境支付(CIPS)"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 36,
+      "code": "600396",
+      "name": "华电辽能",
+      "price": 9.05,
+      "turnover": 14.35,
+      "change_pct": -10.04,
+      "hot_value": "83438.0",
+      "rank_chg": 0,
+      "popularity_tag": "4天2板",
+      "concept_tags": [
+        "碳中和",
+        "储能"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 37,
+      "code": "601777",
+      "name": "千里科技",
+      "price": 6.78,
+      "turnover": 0.39,
+      "change_pct": 10.06,
+      "hot_value": "81437.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "两轮车",
+        "无人驾驶"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 38,
+      "code": "000555",
+      "name": "神州信息",
+      "price": 12.71,
+      "turnover": 22.66,
+      "change_pct": -8.89,
+      "hot_value": "80837.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "数字货币",
+        "跨境支付(CIPS)"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 39,
+      "code": "603728",
+      "name": "鸣志电器",
+      "price": 60.45,
+      "turnover": 4.77,
+      "change_pct": 10.01,
+      "hot_value": "80629.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "减速器",
+        "人形机器人"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 40,
+      "code": "603926",
+      "name": "铁流股份",
+      "price": 25.3,
+      "turnover": 9.35,
+      "change_pct": 10.0,
+      "hot_value": "79541.0",
+      "rank_chg": 0,
+      "popularity_tag": "2天2板",
+      "concept_tags": [
+        "农机",
+        "长安汽车概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 41,
+      "code": "301391",
+      "name": "卡莱特",
+      "price": 72.86,
+      "turnover": 19.14,
+      "change_pct": 19.99,
+      "hot_value": "77224.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "华为昇腾",
+        "MicroLED概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 42,
+      "code": "300502",
+      "name": "新易盛",
+      "price": 199.15,
+      "turnover": 7.41,
+      "change_pct": 5.37,
+      "hot_value": "73719.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "共封装光学(CPO)",
+        "5G"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 43,
+      "code": "000676",
+      "name": "智度股份",
+      "price": 6.79,
+      "turnover": 7.35,
+      "change_pct": 10.05,
+      "hot_value": "73529.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "快手概念",
+        "拼多多概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 44,
+      "code": "603370",
+      "name": "华新精科",
+      "price": 34.96,
+      "turnover": 30.32,
+      "change_pct": -4.43,
+      "hot_value": "73335.0",
+      "rank_chg": 0,
+      "popularity_tag": "6天4板",
+      "concept_tags": [
+        "人形机器人",
+        "工业母机"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 45,
+      "code": "003013",
+      "name": "地铁设计",
+      "price": 26.35,
+      "turnover": 4.67,
+      "change_pct": 7.16,
+      "hot_value": "73204.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "地下管网",
+        "PPP概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 46,
+      "code": "603399",
+      "name": "永杉锂业",
+      "price": 10.74,
+      "turnover": 9.62,
+      "change_pct": 10.04,
+      "hot_value": "72717.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "固态电池",
+        "锂电池概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 47,
+      "code": "001212",
+      "name": "中旗新材",
+      "price": 30.9,
+      "turnover": 12.05,
+      "change_pct": 4.01,
+      "hot_value": "71751.0",
+      "rank_chg": 0,
+      "popularity_tag": "3天2板",
+      "concept_tags": [
+        "先进封装",
+        "玻璃基板"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 48,
+      "code": "688836",
+      "name": "宇树科技",
+      "price": 762.3,
+      "turnover": 15.91,
+      "change_pct": 4.01,
+      "hot_value": "69658.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "人形机器人",
+        "科创次新股"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 5
+    },
+    {
+      "rank": 49,
+      "code": "002050",
+      "name": "三花智控",
+      "price": 35.79,
+      "turnover": 3.49,
+      "change_pct": 4.53,
+      "hot_value": "69411.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "人形机器人",
+        "汽车热管理"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 50,
+      "code": "600592",
+      "name": "龙溪股份",
+      "price": 16.87,
+      "turnover": 10.74,
+      "change_pct": 9.97,
+      "hot_value": "68778.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "人形机器人",
+        "大飞机"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 51,
+      "code": "002979",
+      "name": "雷赛智能",
+      "price": 57.99,
+      "turnover": 13.29,
+      "change_pct": 10.0,
+      "hot_value": "68232.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "人形机器人",
+        "机器视觉"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 52,
+      "code": "002031",
+      "name": "巨轮智能",
+      "price": 5.19,
+      "turnover": 17.42,
+      "change_pct": 1.76,
+      "hot_value": "66642.0",
+      "rank_chg": 0,
+      "popularity_tag": "2天1板",
+      "concept_tags": [
+        "减速器",
+        "人形机器人"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 53,
+      "code": "603119",
+      "name": "浙江荣泰",
+      "price": 66.72,
+      "turnover": 9.93,
+      "change_pct": 7.86,
+      "hot_value": "66260.0",
+      "rank_chg": 0,
+      "popularity_tag": "2天1板",
+      "concept_tags": [
+        "减速器",
+        "人形机器人"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 54,
+      "code": "603040",
+      "name": "新坐标",
+      "price": 53.83,
+      "turnover": 4.92,
+      "change_pct": 9.99,
+      "hot_value": "65991.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "汽车热管理",
+        "比亚迪概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 55,
+      "code": "600126",
+      "name": "杭钢股份",
+      "price": 6.27,
+      "turnover": 6.74,
+      "change_pct": 5.03,
+      "hot_value": "65173.0",
+      "rank_chg": 0,
+      "popularity_tag": "4天2板",
+      "concept_tags": [
+        "算力租赁",
+        "国资云"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 56,
+      "code": "603629",
+      "name": "利通电子",
+      "price": 53.92,
+      "turnover": 12.07,
+      "change_pct": -10.0,
+      "hot_value": "63073.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "英伟达概念",
+        "OLED"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 57,
+      "code": "000521",
+      "name": "长虹美菱",
+      "price": 5.21,
+      "turnover": 19.78,
+      "change_pct": -10.02,
+      "hot_value": "62733.0",
+      "rank_chg": 0,
+      "popularity_tag": "9天5板",
+      "concept_tags": [
+        "高股息精选",
+        "血氧仪"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 58,
+      "code": "002724",
+      "name": "海洋王",
+      "price": 9.58,
+      "turnover": 18.66,
+      "change_pct": 2.68,
+      "hot_value": "61754.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "军工",
+        "无人机"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 59,
+      "code": "603778",
+      "name": "ST国晟",
+      "price": 2.68,
+      "turnover": 24.09,
+      "change_pct": -9.76,
+      "hot_value": "61713.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "TOPCON电池",
+        "HJT电池"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 60,
+      "code": "002015",
+      "name": "协鑫能科",
+      "price": 10.11,
+      "turnover": 1.57,
+      "change_pct": -9.97,
+      "hot_value": "59643.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "算力租赁",
+        "云计算"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 61,
+      "code": "000525",
+      "name": "红太阳",
+      "price": 4.85,
+      "turnover": 14.95,
+      "change_pct": -10.02,
+      "hot_value": "58443.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "草甘膦",
+        "NMN概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 62,
+      "code": "601908",
+      "name": "京运通",
+      "price": 2.75,
+      "turnover": 4.66,
+      "change_pct": 10.0,
+      "hot_value": "57226.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "硅能源",
+        "风电"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 63,
+      "code": "603986",
+      "name": "兆易创新",
+      "price": 222.97,
+      "turnover": 3.43,
+      "change_pct": 0.75,
+      "hot_value": "56668.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "存储芯片",
+        "汽车芯片"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 64,
+      "code": "000592",
+      "name": "平潭发展",
+      "price": 6.9,
+      "turnover": 9.86,
+      "change_pct": 0.88,
+      "hot_value": "56661.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "福建自贸区",
+        "海峡两岸"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 65,
+      "code": "300394",
+      "name": "天孚通信",
+      "price": 152.85,
+      "turnover": 6.57,
+      "change_pct": 6.29,
+      "hot_value": "56296.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "共封装光学(CPO)",
+        "光纤概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 66,
+      "code": "300608",
+      "name": "思特奇",
+      "price": 10.75,
+      "turnover": 15.22,
+      "change_pct": 19.98,
+      "hot_value": "55828.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "Web3.0",
+        "华为欧拉"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 67,
+      "code": "002969",
+      "name": "嘉美包装",
+      "price": 8.05,
+      "turnover": 4.7,
+      "change_pct": 0.88,
+      "hot_value": "55602.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "海峡两岸",
+        "2026中报预增"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 68,
+      "code": "688256",
+      "name": "寒武纪",
+      "price": 949.5,
+      "turnover": 1.84,
+      "change_pct": -3.7,
+      "hot_value": "55316.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "先进封装",
+        "汽车芯片"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 69,
+      "code": "688498",
+      "name": "源杰科技",
+      "price": 816.0,
+      "turnover": 8.65,
+      "change_pct": 11.96,
+      "hot_value": "54918.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "共封装光学(CPO)",
+        "光纤概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 70,
+      "code": "002692",
+      "name": "远程股份",
+      "price": 4.17,
+      "turnover": 13.18,
+      "change_pct": 10.03,
+      "hot_value": "54166.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "数字经济",
+        "智能电网"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 71,
+      "code": "600172",
+      "name": "黄河旋风",
+      "price": 10.19,
+      "turnover": 9.26,
+      "change_pct": 1.49,
+      "hot_value": "54155.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "培育钻石",
+        "第三代半导体"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 72,
+      "code": "603083",
+      "name": "剑桥科技",
+      "price": 106.3,
+      "turnover": 13.0,
+      "change_pct": 7.54,
+      "hot_value": "54125.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "共封装光学(CPO)",
+        "F5G概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 73,
+      "code": "000546",
+      "name": "金圆股份",
+      "price": 3.93,
+      "turnover": 2.56,
+      "change_pct": 10.08,
+      "hot_value": "52817.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "盐湖提锂",
+        "金属铜"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 74,
+      "code": "603933",
+      "name": "睿能科技",
+      "price": 17.97,
+      "turnover": 3.06,
+      "change_pct": 9.98,
+      "hot_value": "52316.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "工业母机",
+        "人形机器人"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 75,
+      "code": "603316",
+      "name": "诚邦股份",
+      "price": 13.3,
+      "turnover": 24.3,
+      "change_pct": 3.74,
+      "hot_value": "52269.0",
+      "rank_chg": 0,
+      "popularity_tag": "7天4板",
+      "concept_tags": [
+        "存储芯片",
+        "芯片概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 76,
+      "code": "300027",
+      "name": "ST华谊",
+      "price": 0.85,
+      "turnover": 10.19,
+      "change_pct": -16.67,
+      "hot_value": "51484.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "短剧游戏",
+        "文化传媒概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 77,
+      "code": "002364",
+      "name": "中恒电气",
+      "price": 25.73,
+      "turnover": 15.59,
+      "change_pct": -1.04,
+      "hot_value": "51205.0",
+      "rank_chg": 0,
+      "popularity_tag": "3天2板",
+      "concept_tags": [
+        "5G",
+        "数据中心(AIDC)"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 78,
+      "code": "002432",
+      "name": "九安医疗",
+      "price": 56.91,
+      "turnover": 10.19,
+      "change_pct": 1.12,
+      "hot_value": "51098.0",
+      "rank_chg": 0,
+      "popularity_tag": "4天2板",
+      "concept_tags": [
+        "血氧仪",
+        "智能穿戴"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 79,
+      "code": "605488",
+      "name": "福莱新材",
+      "price": 53.05,
+      "turnover": 16.84,
+      "change_pct": -4.16,
+      "hot_value": "50934.0",
+      "rank_chg": 0,
+      "popularity_tag": "2天1板",
+      "concept_tags": [
+        "人形机器人",
+        "苹果概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 80,
+      "code": "000559",
+      "name": "万向钱潮",
+      "price": 11.94,
+      "turnover": 6.41,
+      "change_pct": -1.24,
+      "hot_value": "50434.0",
+      "rank_chg": 0,
+      "popularity_tag": "2天1板",
+      "concept_tags": [
+        "人形机器人",
+        "机器人概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 81,
+      "code": "601689",
+      "name": "拓普集团",
+      "price": 54.19,
+      "turnover": 3.68,
+      "change_pct": 7.75,
+      "hot_value": "50004.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "人形机器人",
+        "汽车热管理"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 82,
+      "code": "300508",
+      "name": "维宏股份",
+      "price": 54.96,
+      "turnover": 24.59,
+      "change_pct": 20.0,
+      "hot_value": "49419.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "人形机器人",
+        "机器视觉"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 83,
+      "code": "000068",
+      "name": "华控赛格",
+      "price": 2.92,
+      "turnover": 2.52,
+      "change_pct": 10.19,
+      "hot_value": "49227.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "PPP概念",
+        "创投"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 84,
+      "code": "688825",
+      "name": "长鑫科技",
+      "price": 40.23,
+      "turnover": 2.88,
+      "change_pct": 0.4,
+      "hot_value": "49120.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "国家大基金持股",
+        "存储芯片"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 10
+    },
+    {
+      "rank": 85,
+      "code": "000066",
+      "name": "中国长城",
+      "price": 12.77,
+      "turnover": 5.57,
+      "change_pct": -2.89,
+      "hot_value": "48863.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "量子科技",
+        "国产操作系统"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 86,
+      "code": "600821",
+      "name": "金开新能",
+      "price": 5.55,
+      "turnover": 10.94,
+      "change_pct": 6.73,
+      "hot_value": "48295.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "碳交易",
+        "绿色电力"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 87,
+      "code": "600467",
+      "name": "好当家",
+      "price": 3.36,
+      "turnover": 14.78,
+      "change_pct": -9.92,
+      "hot_value": "48278.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "中韩自贸区",
+        "预制菜"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 88,
+      "code": "000678",
+      "name": "襄阳轴承",
+      "price": 16.78,
+      "turnover": 18.39,
+      "change_pct": -3.34,
+      "hot_value": "47609.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "减速器",
+        "农机"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 89,
+      "code": "601138",
+      "name": "工业富联",
+      "price": 37.77,
+      "turnover": 0.61,
+      "change_pct": 2.03,
+      "hot_value": "47383.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "共封装光学(CPO)",
+        "同花顺果指数"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 90,
+      "code": "000586",
+      "name": "汇源通信",
+      "price": 10.24,
+      "turnover": 6.68,
+      "change_pct": 9.99,
+      "hot_value": "47071.0",
+      "rank_chg": 0,
+      "popularity_tag": "首板涨停",
+      "concept_tags": [
+        "光纤概念",
+        "5G"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 91,
+      "code": "000890",
+      "name": "法尔胜",
+      "price": 5.82,
+      "turnover": 22.43,
+      "change_pct": -10.05,
+      "hot_value": "45764.0",
+      "rank_chg": 0,
+      "popularity_tag": "2天1板",
+      "concept_tags": [
+        "污水处理",
+        "净水概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 92,
+      "code": "002281",
+      "name": "光迅科技",
+      "price": 105.79,
+      "turnover": 7.13,
+      "change_pct": -1.03,
+      "hot_value": "45686.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "F5G概念",
+        "共封装光学(CPO)"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 93,
+      "code": "002164",
+      "name": "宁波东力",
+      "price": 25.3,
+      "turnover": 14.41,
+      "change_pct": 0.12,
+      "hot_value": "45398.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "减速器",
+        "人形机器人"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 94,
+      "code": "000572",
+      "name": "海马汽车",
+      "price": 3.22,
+      "turnover": 13.71,
+      "change_pct": -5.57,
+      "hot_value": "45148.0",
+      "rank_chg": 0,
+      "popularity_tag": "3天2板",
+      "concept_tags": [
+        "网约车",
+        "乡村振兴"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 95,
+      "code": "600641",
+      "name": "先导基电",
+      "price": 32.57,
+      "turnover": 11.22,
+      "change_pct": -1.93,
+      "hot_value": "45000.0",
+      "rank_chg": 0,
+      "popularity_tag": "2天1板",
+      "concept_tags": [
+        "存储芯片",
+        "第三代半导体"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 96,
+      "code": "600280",
+      "name": "中央商场",
+      "price": 3.38,
+      "turnover": 19.66,
+      "change_pct": 6.62,
+      "hot_value": "44980.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "物业管理"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 97,
+      "code": "002456",
+      "name": "欧菲光",
+      "price": 5.85,
+      "turnover": 6.8,
+      "change_pct": 2.63,
+      "hot_value": "44678.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "星闪概念",
+        "长安汽车概念"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 98,
+      "code": "002077",
+      "name": "大港股份",
+      "price": 14.17,
+      "turnover": 16.98,
+      "change_pct": 0.71,
+      "hot_value": "42882.0",
+      "rank_chg": 0,
+      "popularity_tag": "2天1板",
+      "concept_tags": [
+        "汽车芯片",
+        "存储芯片"
+      ],
+      "analyse": "",
+      "xueqiu_rank": 0,
+      "browse_rank": 0
+    },
+    {
+      "rank": 99,
+      "code": "002747",
+      "name": "埃斯顿",
+      "price": 29.13,
+      "turnover": 10.11,
+      "change_pct": 3.74,
+      "hot_value": "42778.0",
+      "rank_chg": 0,
+      "popularity_tag": "",
+      "concept_tags": [
+        "人形机器人",
+        "工业母机"
       ],
       "analyse": "",
       "xueqiu_rank": 0,
@@ -1786,17 +1786,17 @@
     },
     {
       "rank": 100,
-      "code": "600127",
-      "name": "金健米业",
-      "price": 8.91,
-      "turnover": 14.87,
-      "change_pct": -2.09,
-      "hot_value": "84969.0",
+      "code": "002197",
+      "name": "证通电子",
+      "price": 8.18,
+      "turnover": 27.7,
+      "change_pct": -5.21,
+      "hot_value": "42310.0",
       "rank_chg": 0,
       "popularity_tag": "",
       "concept_tags": [
-        "玉米",
-        "粮食概念"
+        "数字水印",
+        "网络安全"
       ],
       "analyse": "",
       "xueqiu_rank": 0,
