@@ -1,597 +1,604 @@
 {
-  "update_time": "2026-12-18 22:20:38",
+  "update_time": "2026-12-19 01:33:36",
   "data": [
-    {
-      "name": "存储芯片",
-      "zt_count": 3,
-      "total_in_rank": 4,
-      "total_hot": 60710.0,
-      "stocks": [
-        {
-          "code": "603316",
-          "name": "诚邦股份",
-          "change_pct": 10.0,
-          "hot_value": "16369.0",
-          "is_zt": true
-        },
-        {
-          "code": "603690",
-          "name": "至纯科技",
-          "change_pct": 9.99,
-          "hot_value": "12520.0",
-          "is_zt": true
-        },
-        {
-          "code": "002119",
-          "name": "康强电子",
-          "change_pct": 9.98,
-          "hot_value": "19167.0",
-          "is_zt": true
-        },
-        {
-          "code": "688825",
-          "name": "长鑫科技",
-          "change_pct": 2.12,
-          "hot_value": "12654.0",
-          "is_zt": false
-        }
-      ],
-      "avg_hot": 15177.5
-    },
     {
       "name": "国企改革",
       "zt_count": 3,
       "total_in_rank": 3,
-      "total_hot": 48511.0,
+      "total_hot": 136108.0,
       "stocks": [
         {
           "code": "000881",
           "name": "中广核技",
           "change_pct": 10.08,
-          "hot_value": "12540.0",
+          "hot_value": "34044.0",
           "is_zt": true
         },
         {
           "code": "600719",
           "name": "大连热电",
           "change_pct": 10.07,
-          "hot_value": "22999.0",
+          "hot_value": "66509.0",
           "is_zt": true
         },
         {
           "code": "600658",
           "name": "电子城",
           "change_pct": 9.95,
-          "hot_value": "12972.0",
+          "hot_value": "35555.0",
           "is_zt": true
         }
       ],
-      "avg_hot": 16170.333333333334
+      "avg_hot": 45369.333333333336
+    },
+    {
+      "name": "存储芯片",
+      "zt_count": 3,
+      "total_in_rank": 3,
+      "total_hot": 141115.0,
+      "stocks": [
+        {
+          "code": "603316",
+          "name": "诚邦股份",
+          "change_pct": 10.0,
+          "hot_value": "47429.0",
+          "is_zt": true
+        },
+        {
+          "code": "603690",
+          "name": "至纯科技",
+          "change_pct": 9.99,
+          "hot_value": "37453.0",
+          "is_zt": true
+        },
+        {
+          "code": "002119",
+          "name": "康强电子",
+          "change_pct": 9.98,
+          "hot_value": "56233.0",
+          "is_zt": true
+        }
+      ],
+      "avg_hot": 47038.333333333336
     },
     {
       "name": "卫星导航",
       "zt_count": 2,
       "total_in_rank": 3,
-      "total_hot": 65133.0,
+      "total_hot": 196267.0,
       "stocks": [
         {
           "code": "002565",
           "name": "顺灏股份",
           "change_pct": 10.05,
-          "hot_value": "15639.0",
+          "hot_value": "46602.0",
           "is_zt": true
         },
         {
           "code": "002583",
           "name": "海能达",
           "change_pct": 9.98,
-          "hot_value": "31989.0",
+          "hot_value": "97562.0",
           "is_zt": true
         },
         {
           "code": "600877",
           "name": "电科芯片",
           "change_pct": 3.36,
-          "hot_value": "17505.0",
+          "hot_value": "52103.0",
           "is_zt": false
         }
       ],
-      "avg_hot": 21711.0
+      "avg_hot": 65422.333333333336
     },
     {
       "name": "海南自贸区",
       "zt_count": 2,
       "total_in_rank": 2,
-      "total_hot": 28694.0,
+      "total_hot": 84312.0,
       "stocks": [
         {
           "code": "000796",
           "name": "凯撒旅业",
           "change_pct": 10.1,
-          "hot_value": "15840.0",
+          "hot_value": "43816.0",
           "is_zt": true
         },
         {
           "code": "002163",
           "name": "海南发展",
           "change_pct": 9.93,
-          "hot_value": "12854.0",
+          "hot_value": "40496.0",
           "is_zt": true
         }
       ],
-      "avg_hot": 14347.0
+      "avg_hot": 42156.0
     },
     {
       "name": "华为鲲鹏",
       "zt_count": 1,
       "total_in_rank": 3,
-      "total_hot": 77094.0,
+      "total_hot": 226536.0,
       "stocks": [
         {
           "code": "002642",
           "name": "荣联科技",
           "change_pct": 10.02,
-          "hot_value": "37830.0",
+          "hot_value": "109539.0",
           "is_zt": true
         },
         {
           "code": "600797",
           "name": "浙大网新",
           "change_pct": 3.12,
-          "hot_value": "20781.0",
+          "hot_value": "62409.0",
           "is_zt": false
         },
         {
           "code": "600410",
           "name": "华胜天成",
           "change_pct": -1.32,
-          "hot_value": "18483.0",
+          "hot_value": "54588.0",
           "is_zt": false
         }
       ],
-      "avg_hot": 25698.0
-    },
-    {
-      "name": "预制菜",
-      "zt_count": 1,
-      "total_in_rank": 2,
-      "total_hot": 84162.0,
-      "stocks": [
-        {
-          "code": "000721",
-          "name": "西安饮食",
-          "change_pct": 10.02,
-          "hot_value": "39307.0",
-          "is_zt": true
-        },
-        {
-          "code": "002086",
-          "name": "东方海洋",
-          "change_pct": -8.28,
-          "hot_value": "44855.0",
-          "is_zt": false
-        }
-      ],
-      "avg_hot": 42081.0
+      "avg_hot": 75512.0
     },
     {
       "name": "跨境支付(CIPS)",
       "zt_count": 1,
-      "total_in_rank": 2,
-      "total_hot": 56582.0,
+      "total_in_rank": 3,
+      "total_hot": 234809.0,
       "stocks": [
         {
           "code": "002017",
           "name": "东信和平",
           "change_pct": 10.01,
-          "hot_value": "23736.0",
+          "hot_value": "96150.0",
           "is_zt": true
         },
         {
           "code": "002268",
           "name": "电科网安",
           "change_pct": 5.96,
-          "hot_value": "32846.0",
+          "hot_value": "105415.0",
+          "is_zt": false
+        },
+        {
+          "code": "000555",
+          "name": "神州信息",
+          "change_pct": 0.99,
+          "hot_value": "33244.0",
           "is_zt": false
         }
       ],
-      "avg_hot": 28291.0
+      "avg_hot": 78269.66666666667
+    },
+    {
+      "name": "预制菜",
+      "zt_count": 1,
+      "total_in_rank": 2,
+      "total_hot": 256053.0,
+      "stocks": [
+        {
+          "code": "000721",
+          "name": "西安饮食",
+          "change_pct": 10.02,
+          "hot_value": "121290.0",
+          "is_zt": true
+        },
+        {
+          "code": "002086",
+          "name": "东方海洋",
+          "change_pct": -8.28,
+          "hot_value": "134763.0",
+          "is_zt": false
+        }
+      ],
+      "avg_hot": 128026.5
     },
     {
       "name": "冰雪产业",
       "zt_count": 1,
       "total_in_rank": 2,
-      "total_hot": 39570.0,
+      "total_hot": 109831.0,
       "stocks": [
         {
           "code": "000888",
           "name": "峨眉山A",
           "change_pct": 10.0,
-          "hot_value": "28387.0",
+          "hot_value": "77411.0",
           "is_zt": true
         },
         {
           "code": "000530",
           "name": "冰山冷热",
           "change_pct": 1.57,
-          "hot_value": "11183.0",
+          "hot_value": "32420.0",
           "is_zt": false
         }
       ],
-      "avg_hot": 19785.0
+      "avg_hot": 54915.5
     },
     {
       "name": "减速器",
       "zt_count": 1,
       "total_in_rank": 2,
-      "total_hot": 33430.0,
+      "total_hot": 98688.0,
       "stocks": [
         {
           "code": "002031",
           "name": "巨轮智能",
           "change_pct": 10.08,
-          "hot_value": "21151.0",
+          "hot_value": "59619.0",
           "is_zt": true
         },
         {
           "code": "000678",
           "name": "襄阳轴承",
           "change_pct": 1.19,
-          "hot_value": "12279.0",
+          "hot_value": "39069.0",
           "is_zt": false
         }
       ],
-      "avg_hot": 16715.0
+      "avg_hot": 49344.0
+    },
+    {
+      "name": "乡村振兴",
+      "zt_count": 1,
+      "total_in_rank": 2,
+      "total_hot": 95549.0,
+      "stocks": [
+        {
+          "code": "000572",
+          "name": "海马汽车",
+          "change_pct": 10.06,
+          "hot_value": "58783.0",
+          "is_zt": true
+        },
+        {
+          "code": "600103",
+          "name": "青山纸业",
+          "change_pct": 2.48,
+          "hot_value": "36766.0",
+          "is_zt": false
+        }
+      ],
+      "avg_hot": 47774.5
     },
     {
       "name": "财税数字化",
       "zt_count": 1,
       "total_in_rank": 2,
-      "total_hot": 29785.0,
+      "total_hot": 86574.0,
       "stocks": [
         {
           "code": "002368",
           "name": "太极股份",
           "change_pct": 9.98,
-          "hot_value": "16466.0",
+          "hot_value": "46862.0",
           "is_zt": true
         },
         {
           "code": "600839",
           "name": "四川长虹",
           "change_pct": -4.6,
-          "hot_value": "13319.0",
+          "hot_value": "39712.0",
           "is_zt": false
         }
       ],
-      "avg_hot": 14892.5
+      "avg_hot": 43287.0
     },
     {
       "name": "光纤概念",
       "zt_count": 1,
       "total_in_rank": 2,
-      "total_hot": 26072.0,
+      "total_hot": 78867.0,
       "stocks": [
         {
           "code": "000586",
           "name": "汇源通信",
           "change_pct": 10.04,
-          "hot_value": "12524.0",
+          "hot_value": "39145.0",
           "is_zt": true
         },
         {
           "code": "002384",
           "name": "东山精密",
           "change_pct": -4.18,
-          "hot_value": "13548.0",
+          "hot_value": "39722.0",
           "is_zt": false
         }
       ],
-      "avg_hot": 13036.0
+      "avg_hot": 39433.5
     },
     {
       "name": "职业教育",
       "zt_count": 1,
       "total_in_rank": 1,
-      "total_hot": 39307.0,
+      "total_hot": 121290.0,
       "stocks": [
         {
           "code": "000721",
           "name": "西安饮食",
           "change_pct": 10.02,
-          "hot_value": "39307.0",
+          "hot_value": "121290.0",
           "is_zt": true
         }
       ],
-      "avg_hot": 39307.0
+      "avg_hot": 121290.0
     },
     {
       "name": "数据安全",
       "zt_count": 1,
       "total_in_rank": 1,
-      "total_hot": 37830.0,
+      "total_hot": 109539.0,
       "stocks": [
         {
           "code": "002642",
           "name": "荣联科技",
           "change_pct": 10.02,
-          "hot_value": "37830.0",
+          "hot_value": "109539.0",
           "is_zt": true
         }
       ],
-      "avg_hot": 37830.0
+      "avg_hot": 109539.0
     },
     {
       "name": "量子科技",
       "zt_count": 1,
       "total_in_rank": 1,
-      "total_hot": 31989.0,
+      "total_hot": 97562.0,
       "stocks": [
         {
           "code": "002583",
           "name": "海能达",
           "change_pct": 9.98,
-          "hot_value": "31989.0",
+          "hot_value": "97562.0",
           "is_zt": true
         }
       ],
-      "avg_hot": 31989.0
-    },
-    {
-      "name": "军工",
-      "zt_count": 1,
-      "total_in_rank": 1,
-      "total_hot": 29036.0,
-      "stocks": [
-        {
-          "code": "002724",
-          "name": "海洋王",
-          "change_pct": 9.96,
-          "hot_value": "29036.0",
-          "is_zt": true
-        }
-      ],
-      "avg_hot": 29036.0
-    },
-    {
-      "name": "无人机",
-      "zt_count": 1,
-      "total_in_rank": 1,
-      "total_hot": 29036.0,
-      "stocks": [
-        {
-          "code": "002724",
-          "name": "海洋王",
-          "change_pct": 9.96,
-          "hot_value": "29036.0",
-          "is_zt": true
-        }
-      ],
-      "avg_hot": 29036.0
-    },
-    {
-      "name": "啤酒概念",
-      "zt_count": 1,
-      "total_in_rank": 1,
-      "total_hot": 28387.0,
-      "stocks": [
-        {
-          "code": "000888",
-          "name": "峨眉山A",
-          "change_pct": 10.0,
-          "hot_value": "28387.0",
-          "is_zt": true
-        }
-      ],
-      "avg_hot": 28387.0
-    },
-    {
-      "name": "智能音箱",
-      "zt_count": 1,
-      "total_in_rank": 1,
-      "total_hot": 25816.0,
-      "stocks": [
-        {
-          "code": "002045",
-          "name": "国光电器",
-          "change_pct": 9.97,
-          "hot_value": "25816.0",
-          "is_zt": true
-        }
-      ],
-      "avg_hot": 25816.0
-    },
-    {
-      "name": "元宇宙",
-      "zt_count": 1,
-      "total_in_rank": 1,
-      "total_hot": 25816.0,
-      "stocks": [
-        {
-          "code": "002045",
-          "name": "国光电器",
-          "change_pct": 9.97,
-          "hot_value": "25816.0",
-          "is_zt": true
-        }
-      ],
-      "avg_hot": 25816.0
+      "avg_hot": 97562.0
     },
     {
       "name": "电子身份证",
       "zt_count": 1,
       "total_in_rank": 1,
-      "total_hot": 23736.0,
+      "total_hot": 96150.0,
       "stocks": [
         {
           "code": "002017",
           "name": "东信和平",
           "change_pct": 10.01,
-          "hot_value": "23736.0",
+          "hot_value": "96150.0",
           "is_zt": true
         }
       ],
-      "avg_hot": 23736.0
+      "avg_hot": 96150.0
+    },
+    {
+      "name": "智能音箱",
+      "zt_count": 1,
+      "total_in_rank": 1,
+      "total_hot": 81203.0,
+      "stocks": [
+        {
+          "code": "002045",
+          "name": "国光电器",
+          "change_pct": 9.97,
+          "hot_value": "81203.0",
+          "is_zt": true
+        }
+      ],
+      "avg_hot": 81203.0
+    },
+    {
+      "name": "元宇宙",
+      "zt_count": 1,
+      "total_in_rank": 1,
+      "total_hot": 81203.0,
+      "stocks": [
+        {
+          "code": "002045",
+          "name": "国光电器",
+          "change_pct": 9.97,
+          "hot_value": "81203.0",
+          "is_zt": true
+        }
+      ],
+      "avg_hot": 81203.0
+    },
+    {
+      "name": "啤酒概念",
+      "zt_count": 1,
+      "total_in_rank": 1,
+      "total_hot": 77411.0,
+      "stocks": [
+        {
+          "code": "000888",
+          "name": "峨眉山A",
+          "change_pct": 10.0,
+          "hot_value": "77411.0",
+          "is_zt": true
+        }
+      ],
+      "avg_hot": 77411.0
+    },
+    {
+      "name": "军工",
+      "zt_count": 1,
+      "total_in_rank": 1,
+      "total_hot": 72591.0,
+      "stocks": [
+        {
+          "code": "002724",
+          "name": "海洋王",
+          "change_pct": 9.96,
+          "hot_value": "72591.0",
+          "is_zt": true
+        }
+      ],
+      "avg_hot": 72591.0
+    },
+    {
+      "name": "无人机",
+      "zt_count": 1,
+      "total_in_rank": 1,
+      "total_hot": 72591.0,
+      "stocks": [
+        {
+          "code": "002724",
+          "name": "海洋王",
+          "change_pct": 9.96,
+          "hot_value": "72591.0",
+          "is_zt": true
+        }
+      ],
+      "avg_hot": 72591.0
     },
     {
       "name": "大连自贸区",
       "zt_count": 1,
       "total_in_rank": 1,
-      "total_hot": 22999.0,
+      "total_hot": 66509.0,
       "stocks": [
         {
           "code": "600719",
           "name": "大连热电",
           "change_pct": 10.07,
-          "hot_value": "22999.0",
+          "hot_value": "66509.0",
           "is_zt": true
         }
       ],
-      "avg_hot": 22999.0
+      "avg_hot": 66509.0
     },
     {
       "name": "碳中和",
       "zt_count": 1,
       "total_in_rank": 1,
-      "total_hot": 21367.0,
+      "total_hot": 64060.0,
       "stocks": [
         {
           "code": "600396",
           "name": "华电辽能",
           "change_pct": 9.98,
-          "hot_value": "21367.0",
+          "hot_value": "64060.0",
           "is_zt": true
         }
       ],
-      "avg_hot": 21367.0
+      "avg_hot": 64060.0
     },
     {
       "name": "储能",
       "zt_count": 1,
       "total_in_rank": 1,
-      "total_hot": 21367.0,
+      "total_hot": 64060.0,
       "stocks": [
         {
           "code": "600396",
           "name": "华电辽能",
           "change_pct": 9.98,
-          "hot_value": "21367.0",
+          "hot_value": "64060.0",
           "is_zt": true
         }
       ],
-      "avg_hot": 21367.0
+      "avg_hot": 64060.0
     },
     {
       "name": "人形机器人",
       "zt_count": 1,
       "total_in_rank": 1,
-      "total_hot": 21151.0,
+      "total_hot": 59619.0,
       "stocks": [
         {
           "code": "002031",
           "name": "巨轮智能",
           "change_pct": 10.08,
-          "hot_value": "21151.0",
+          "hot_value": "59619.0",
           "is_zt": true
         }
       ],
-      "avg_hot": 21151.0
-    },
-    {
-      "name": "先进封装",
-      "zt_count": 1,
-      "total_in_rank": 1,
-      "total_hot": 19167.0,
-      "stocks": [
-        {
-          "code": "002119",
-          "name": "康强电子",
-          "change_pct": 9.98,
-          "hot_value": "19167.0",
-          "is_zt": true
-        }
-      ],
-      "avg_hot": 19167.0
+      "avg_hot": 59619.0
     },
     {
       "name": "网约车",
       "zt_count": 1,
       "total_in_rank": 1,
-      "total_hot": 19117.0,
+      "total_hot": 58783.0,
       "stocks": [
         {
           "code": "000572",
           "name": "海马汽车",
           "change_pct": 10.06,
-          "hot_value": "19117.0",
+          "hot_value": "58783.0",
           "is_zt": true
         }
       ],
-      "avg_hot": 19117.0
+      "avg_hot": 58783.0
     },
     {
-      "name": "乡村振兴",
+      "name": "先进封装",
       "zt_count": 1,
       "total_in_rank": 1,
-      "total_hot": 19117.0,
+      "total_hot": 56233.0,
       "stocks": [
         {
-          "code": "000572",
-          "name": "海马汽车",
-          "change_pct": 10.06,
-          "hot_value": "19117.0",
-          "is_zt": true
-        }
-      ],
-      "avg_hot": 19117.0
-    },
-    {
-      "name": "DRG/DIP",
-      "zt_count": 1,
-      "total_in_rank": 1,
-      "total_hot": 16466.0,
-      "stocks": [
-        {
-          "code": "002368",
-          "name": "太极股份",
+          "code": "002119",
+          "name": "康强电子",
           "change_pct": 9.98,
-          "hot_value": "16466.0",
+          "hot_value": "56233.0",
           "is_zt": true
         }
       ],
-      "avg_hot": 16466.0
+      "avg_hot": 56233.0
     },
     {
       "name": "芯片概念",
       "zt_count": 1,
       "total_in_rank": 1,
-      "total_hot": 16369.0,
+      "total_hot": 47429.0,
       "stocks": [
         {
           "code": "603316",
           "name": "诚邦股份",
           "change_pct": 10.0,
-          "hot_value": "16369.0",
+          "hot_value": "47429.0",
           "is_zt": true
         }
       ],
-      "avg_hot": 16369.0
+      "avg_hot": 47429.0
     },
     {
-      "name": "免税店",
+      "name": "DRG/DIP",
       "zt_count": 1,
       "total_in_rank": 1,
-      "total_hot": 15840.0,
+      "total_hot": 46862.0,
       "stocks": [
         {
-          "code": "000796",
-          "name": "凯撒旅业",
-          "change_pct": 10.1,
-          "hot_value": "15840.0",
+          "code": "002368",
+          "name": "太极股份",
+          "change_pct": 9.98,
+          "hot_value": "46862.0",
           "is_zt": true
         }
       ],
-      "avg_hot": 15840.0
+      "avg_hot": 46862.0
+    },
+    {
+      "name": "商业航天",
+      "zt_count": 1,
+      "total_in_rank": 1,
+      "total_hot": 46602.0,
+      "stocks": [
+        {
+          "code": "002565",
+          "name": "顺灏股份",
+          "change_pct": 10.05,
+          "hot_value": "46602.0",
+          "is_zt": true
+        }
+      ],
+      "avg_hot": 46602.0
     }
   ]
 }
